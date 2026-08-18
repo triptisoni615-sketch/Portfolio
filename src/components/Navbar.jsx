@@ -107,7 +107,7 @@ export default function Navbar() {
             "
           >
             <span className="text-sm font-medium">
-           <FaGithub />
+              <FaGithub />
             </span>
           </a>
 
@@ -153,11 +153,14 @@ export default function Navbar() {
           {/* Mobile Menu */}
           <button
             onClick={() => setOpen(!open)}
+            aria-label="Toggle menu"
             className="
               flex md:hidden h-10 w-10
               items-center justify-center
               rounded-full
               border border-stone-300 dark:border-stone-700
+              text-stone-700 dark:text-stone-200
+              transition-colors
             "
           >
             {open ? <X size={20} /> : <Menu size={20} />}
