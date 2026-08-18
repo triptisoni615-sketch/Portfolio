@@ -2,7 +2,7 @@
 // function Hero() {
 //   return (
 //     <section className="relative min-h-screen  overflow-hidden bg-[#0b0a09] text-white">
-      
+
 //       {/* Background decorative elements */}
 //       <div className="absolute  left-[-150px] top-[-150px] h-[450px] w-[450px] rounded-full bg-[#6f4e37]/20 blur-[120px]" />
 
@@ -20,12 +20,12 @@
 
 //       {/* Main content */}
 //       <div className="relative z-10 mx-auto flex min-h-screen max-w-7xl items-center px-6 py-30 lg:px-12">
-        
+
 //         <div className="grid w-full items-center gap-16 lg:grid-cols-[1.2fr_0.8fr]">
 
 //           {/* LEFT CONTENT */}
 //           <div>
-            
+
 //             {/* Availability */}
 //             <div className="mb-8 flex items-center gap-3">
 //               <span className="h-2.5 w-2.5 animate-pulse rounded-full bg-[#a67c52]" />
@@ -65,7 +65,7 @@
 
 //             {/* Buttons */}
 //             <div className="mt-10 flex flex-wrap items-center gap-4">
-              
+
 //               <a
 //                 href="#projects"
 //                 className="group rounded-full bg-[#a67c52] px-7 py-3.5 font-medium text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#b8895d] hover:shadow-[0_10px_40px_rgba(166,124,82,0.25)]"
@@ -115,10 +115,10 @@
 
 //           {/* RIGHT SIDE */}
 //           <div className="relative hidden lg:block">
-            
+
 //             {/* Decorative frame */}
 //             <div className="relative mx-auto aspect-square max-w-[420px]">
-              
+
 //               {/* Outer circle */}
 //               <div className="absolute inset-0 rounded-full border border-[#a67c52]/20" />
 
@@ -127,7 +127,7 @@
 
 //               {/* Center */}
 //               <div className="absolute inset-16 flex items-center justify-center rounded-full bg-gradient-to-br from-[#2a1d16] to-[#0d0c0b] shadow-[0_0_100px_rgba(166,124,82,0.12)]">
-                
+
 //                 <div className="text-center">
 //                   <span className="block text-7xl font-semibold tracking-tight text-[#a67c52]">
 //                     &lt;/&gt;
@@ -341,7 +341,10 @@ function Hero() {
             <div className="mt-14 flex items-center gap-7">
 
               <a
-                href="#"
+                href="https://github.com/triptisoni615-sketch"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setOpen(false)}
                 className="
                   text-sm text-stone-400
                   transition
@@ -355,23 +358,33 @@ function Hero() {
 
               <span className="h-1 w-1 rounded-full bg-stone-300 dark:bg-white/20" />
 
-              <a
-                href="#"
-                className="
+              <div className="flex flex-wrap gap-3">
+
+
+                {/* LinkedIn */}
+                <a
+                  href="https://www.linkedin.com/in/tripti-soni-6672b0429/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="
                   text-sm text-stone-400
                   transition
                   hover:text-[#8b5e3c]
                   dark:text-white/40
                   dark:hover:text-[#a67c52]
                 "
-              >
-                LinkedIn
-              </a>
+                >
+                  LinkedIn
+                </a>
+
+              </div>
 
               <span className="h-1 w-1 rounded-full bg-stone-300 dark:bg-white/20" />
 
               <a
-                href="#"
+                href="https://web.telegram.org/k/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="
                   text-sm text-stone-400
                   transition
@@ -380,7 +393,7 @@ function Hero() {
                   dark:hover:text-[#a67c52]
                 "
               >
-                Instagram
+                Telegram
               </a>
             </div>
           </div>
@@ -471,7 +484,7 @@ function Hero() {
                 </p>
 
                 <p className="mt-1 text-lg font-semibold text-[#8b5e3c] dark:text-[#a67c52]">
-                  2+ Years
+                  1.5 Years
                 </p>
               </div>
 
@@ -495,7 +508,7 @@ function Hero() {
                 </p>
 
                 <p className="mt-1 text-lg font-semibold text-stone-900 dark:text-white">
-                  20+
+                  5+
                 </p>
               </div>
 

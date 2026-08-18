@@ -1,5 +1,6 @@
-// Navbar.jsx
 import { motion } from "framer-motion";
+import { FaGithub } from "react-icons/fa";
+
 import {
   Sun,
   Moon,
@@ -7,11 +8,13 @@ import {
   X,
   ArrowUpRight,
 } from "lucide-react";
+
 import { useState } from "react";
 import { useTheme } from "./ThemeContext.jsx";
 
 const navItems = [
   { name: "Home", href: "#home" },
+  { name: "Skills", href: "#skills" },
   { name: "About", href: "#about" },
   { name: "Projects", href: "#projects" },
   { name: "Experience", href: "#experience" },
@@ -54,11 +57,11 @@ export default function Navbar() {
               text-white
             "
           >
-            Ts
+            T
           </span>
 
           <span className="hidden sm:block text-stone-900 dark:text-white">
-            TriptiSoni
+            TRIPTI
           </span>
         </a>
 
@@ -84,6 +87,30 @@ export default function Navbar() {
 
         {/* Actions */}
         <div className="flex items-center gap-2">
+
+          {/* GitHub */}
+          <a
+            href="https://github.com/triptisoni615-sketch"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub Profile"
+            className="
+              flex h-10 items-center justify-center
+              rounded-full
+              border border-stone-300 dark:border-stone-700
+              px-4
+              text-stone-700 dark:text-stone-200
+              transition-all duration-200
+              hover:bg-[#6F4E37]
+              hover:border-[#6F4E37]
+              hover:text-white
+            "
+          >
+            <span className="text-sm font-medium">
+           <FaGithub />
+            </span>
+          </a>
+
           {/* Theme Button */}
           <button
             onClick={toggleTheme}
@@ -152,6 +179,7 @@ export default function Navbar() {
           "
         >
           <div className="flex flex-col gap-1">
+
             {navItems.map((item) => (
               <a
                 key={item.name}
@@ -167,6 +195,23 @@ export default function Navbar() {
                 {item.name}
               </a>
             ))}
+
+            {/* GitHub Mobile */}
+            <a
+              href="https://github.com/triptisoni615-sketch"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setOpen(false)}
+              className="
+                mt-2
+                rounded-2xl px-4 py-3
+                text-stone-700 dark:text-stone-200
+                hover:bg-[#6F4E37]
+                hover:text-white
+              "
+            >
+            </a>
+
           </div>
         </motion.div>
       )}
