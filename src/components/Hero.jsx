@@ -1,6 +1,7 @@
 import { useTheme } from "./ThemeContext.jsx";
 
 function Hero() {
+  
   const { theme } = useTheme();
 
   return (
@@ -13,7 +14,6 @@ function Hero() {
         dark:bg-[#0b0a09] dark:text-white
       "
     >
-      {/* ================= BACKGROUND GLOW ================= */}
       <div
         className="
           absolute left-[-150px] top-[-150px]
@@ -138,7 +138,7 @@ function Hero() {
                   leading-relaxed
                   text-stone-700
                   dark:text-white/80
-                  sm:text-xl
+                  sm:jpegtext-xl
                   md:text-2xl
                 "
               >
